@@ -4,6 +4,21 @@ Landing page satu halaman untuk **MID DEV**, agency jasa pembuatan website & sof
 
 Halaman ini adalah satu file HTML mandiri — tanpa build step, tanpa dependency yang perlu di-install, dan **tanpa file aset terpisah**: logo (WebP), 4 cuplikan video portofolio interaktif 14 detik (WebM + poster WebP), **foto bareng tim inti dengan background transparan**, dan **kartu QRIS pembayaran** disematkan sebagai data URI di dalam `index.html`.
 
+## Ringkasan Proyek (5W1H)
+
+| Aspek | Keterangan |
+|---|---|
+| **What (Apa)** | Landing page satu halaman untuk MID DEV, agency jasa pembuatan website & software custom dengan model kontrak beli putus (sekali bayar, tanpa biaya bulanan wajib). |
+| **Why (Kenapa)** | Menawarkan alternatif yang jelas bagi UMKM/klien yang tidak ingin terikat langganan bulanan, sekaligus menjadi media promosi portofolio dengan bukti video dan QRIS pembayaran langsung di halaman. |
+| **Who (Siapa)** | Ahmad Dafanda Abdullah / MID DEV untuk UMKM, klien kontrak, dan calon pemilik website atau sistem aplikasi custom. |
+| **When (Kapan)** | Dibuat 31 Oktober 2026 untuk kebutuhan landing page KTI/Juraganweb. |
+| **Where (Di mana)** | Dipublikasikan lewat GitHub Pages: https://ahmaddaff.github.io/WEB-KTI/. |
+| **How (Bagaimana / Mekanisme)** | Satu file `index.html` mandiri tanpa build step dan tanpa aset terpisah: logo WebP, 4 cuplikan video portofolio interaktif 14 detik (WebM + poster WebP), foto bareng tim inti berlatar transparan, dan kartu QRIS semuanya disematkan sebagai data URI. Folder `api/gemini.js` menyediakan endpoint proxy AI (opsional, butuh API key) untuk eksperimen asisten di halaman. Cukup dibuka di browser atau disajikan dengan `python -m http.server 8000`. |
+
+**Link live:** https://ahmaddaff.github.io/WEB-KTI/
+
+---
+
 ## Menjalankan secara lokal
 
 Cukup buka `index.html` di browser, atau jalankan server statis:
